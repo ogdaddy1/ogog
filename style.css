@@ -1,0 +1,82 @@
+body {
+  font-family: sans-serif;
+  padding: 1rem;
+  background: #121212;
+  color: #eee;
+  margin: 0;
+}
+.app {
+  max-width: 100%;
+  padding: 0.5rem;
+  margin: auto;
+}
+h1, h2, h3 {
+  text-align: center;
+  font-size: 1.2rem;
+}
+.timer-block, .status, .spend-section, .log-section {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #1e1e1e;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+}
+.big-btn {
+  font-size: 1rem;
+  padding: 0.75rem;
+  width: 100%;
+  cursor: pointer;
+  background: #333;
+  color: #eee;
+  border: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+.big-btn:hover {
+  background: #555;
+}
+input[type=range] {
+  -webkit-appearance: none;
+  background: #444;
+  height: 8px;
+  border-radius: 5px;
+  outline: none;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #eee;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -5px;
+  box-shadow: 0 0 2px #fff;
+}
+#logContainer {
+  background: #2a2a2a;
+  border-radius: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 0.75rem;
+  padding: 0.5rem;
+  color: #ccc;
+  font-family: monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+@media screen and (min-width: 480px) {
+  .button-group {
+    flex-direction: row;
+  }
+  .big-btn {
+    width: auto;
+    flex: 1;
+  }
+}
